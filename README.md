@@ -2,6 +2,8 @@
 
 A small web application for planning cleaning shifts, managing employee availability and finding replacements when employees are absent.
 
+**Live demo:** [Cleaning Scheduler](https://cleaning-scheduler-s6no.onrender.com)
+
 ## Project idea
 
 Cleaning companies need to organize daily work at different cleaning sites. Each site has its own cleaning duration and allowed cleaning hours. Employees also have different working hours and daily working time limits.
